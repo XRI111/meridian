@@ -57,6 +57,9 @@ ruvector.db
 .latest_test_run.json
 .latest_run_full.json
 
+# graphify skill output (auto-generated knowledge graph, per-machine)
+graphify-out/
+
 # Python bytecode — the Python stack is gone, but scripts/ still ships a few
 # stdlib-only helpers (compose-updater-manifest.py, sync-oo-dashboards.py).
 __pycache__/
